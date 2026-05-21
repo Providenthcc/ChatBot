@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Provident Chat</title>
+  <link rel="stylesheet" href="https://embeddable-widgets.pages.dev/chat-widget.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: transparent;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    const s = document.createElement('script');
+    s.src = 'https://embeddable-widgets.pages.dev/chat-widget.umd.js';
+    s.onload = () => {
+      window?.ChatWidget?.initChatWidget &&
+      window.ChatWidget.initChatWidget({
+        agentId: 'a2eaeba2-cd77-4910-83f0-bac77f1e4189'
+      });
+    };
+    s.onerror = (e) => console.error('Failed to load chat widget:', e);
+    document.head.appendChild(s);
+  </script>
+</body>
+</html>
